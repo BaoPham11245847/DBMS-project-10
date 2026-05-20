@@ -23,6 +23,5 @@ Before running this project, ensure you have the following installed:
 * [Python](https://www.python.org/downloads/) (3.8 or higher)
 * `pip` (Python package installer)
 
-##  Installation and Setup
 
 
